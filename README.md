@@ -24,5 +24,5 @@ Este é um projeto de **CRUD (Create, Read, Update, Delete)** para gerenciamento
 
 ### 2️⃣ Clonar o repositório
 ```bash
-git clone https://github.com/seu-usuario/crud-alunos.git
+git clone https://github.com/Matheuskbl/crud-alunos.git
 cd crud-alunos
