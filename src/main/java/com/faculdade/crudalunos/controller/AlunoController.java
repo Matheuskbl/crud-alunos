@@ -5,7 +5,7 @@ import com.faculdade.crudalunos.service.AlunoService;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
-
+@CrossOrigin
 @RestController
 @RequestMapping("/alunos")
 public class AlunoController {
